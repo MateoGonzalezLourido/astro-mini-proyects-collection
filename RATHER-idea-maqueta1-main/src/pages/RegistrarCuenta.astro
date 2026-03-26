@@ -1,0 +1,744 @@
+---
+import Layout from "../layouts/Layout_registrar_inicio_sesion.astro";
+import HeaderNav from "../components/HeaderNavegacion.astro";
+import BodyPage from "../components/BodyPage.astro";
+---
+
+<Layout title="Rather | Registrar Cuenta">
+    <BodyPage>
+        <HeaderNav />
+        <div class="w-full flex justify-center mt-8 h-[calc(100% - 105px)]">
+            <div class="xl:w-[60%] lg:w-[45%] md:w-[40%] w-[45%] sm:block hidden"></div>
+            <div class="xl:w-[40%] lg:w-[55%] md:w-[60%] sm:w-[55%] w-[100%] h-full flex items-center justify-center">
+                <div
+                    class="absolute sm:block hidden xl:left-[60%] lg:left-[45%] md:left-[40%] left-[45%] top-0 w-0.5 h-[calc(100%-3rem)] bg-gradient-to-r from-[rgba(132, 43, 191, 0.55)] to-[rgba(221, 55, 119, 0.55)] from-[#ff3d6167] to-[#ffad9863]"
+                >
+                </div>
+                <form class="w-[450px] rounded-lg pb-6">
+                    <header
+                        class="flex justify-center animate-fade animate-duration-[400ms] animate-ease-in"
+                    >
+                        <h1
+                            class="text-white text-3xl font-poppins shadow-sm [text-shadow:_0px_0px_1.5px_#4f5052] text-center font-medium"
+                        >
+                            Registrar Cuenta
+                        </h1>
+                    </header>
+                    <section class="mt-7 flex justify-center">
+                        <ul class="w-[75%] flex flex-col justify-center">
+                            <li
+                                class="relative w-full h-9 select-none [&>a]:animate-fade-down [&>a]:animate-duration-[800ms] [&>a]:animate-ease-in-out"
+                            >
+                                <a
+                                    href="#"
+                                    class="w-full h-full absolute top-0 left-0"
+                                    ><div
+                                        class="w-full h-10 bg-white hover:bg-[#dfdfdf] cursor-pointer rounded-sm flex items-center justify-center transition-colors duration-200"
+                                    >
+                                        <img
+                                            draggable="false"
+                                            class="w-6 ml-4"
+                                            src="/logo_google.svg"
+                                        /><span
+                                            class="grow text-sm font-semibold font-Open_sans text-center text-[#27272a]"
+                                            >Iniciar sesión con Google</span
+                                        >
+                                    </div></a
+                                >
+                            </li>
+                        </ul>
+                    </section>
+                    <div
+                        class="relative mt-4 mb-3 flex justify-center items-center w-[85%] left-[7.5%]"
+                    >
+                        <div class="h-0.5 flex-1 bg-slate-800 w-full"></div>
+                        <span class="text-lg text-slate-800 mx-1 text-center"
+                            >O</span
+                        >
+                        <div class="h-0.5 grow bg-slate-800"></div>
+                    </div>
+                    <section
+                        class="mt-2 relative flex flex-col w-[75%] left-[12.5%] [&>div>input]:bg-gray-900/5 [&>div>input]:border-b-2 [&>div>input]:border-slate-600/60 [&>div>input]:mt-2 [&>div>input]:h-12 [&>div>input]:outline-none [&>div>input]:pl-3 [&>div>input]:w-full [&>div>input]:font-Inclusive_sans [&>div>input]:py-1 [&>div>input]:text-lg [&>div>input]:transition-all [&>div>input]:duration-100 [&>div>input]:shadow-sm"
+                    >
+                        <div class="relative">
+                            <label
+                                class="label_nombre_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >Nombre</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_nombre pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="text"
+                                    required
+                                    placeholder="Nombre"
+                                    maxlength="40"
+                                    minlength="3"
+                                    name="nombre"
+                                    id="nombre"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="nombre_bt_icon mt-2 h-12 w-12 flex items-center justify-center cursor-pointer transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/name.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3 relative">
+                            <label
+                                class="label_email_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >E-mail</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_email pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="email"
+                                    placeholder="E-mail"
+                                    required
+                                    maxlength="80"
+                                    name="correo"
+                                    id="correo"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="email_bt_icon mt-2 h-12 w-12 flex items-center justify-center cursor-pointer transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/email.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3 relative">
+                            <label
+                                class="label_telefono_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >Teléfono</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_telefono pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="tel"
+                                    placeholder="Teléfono"
+                                    required
+                                    maxlength="20"
+                                    name="telefono"
+                                    id="telefono"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="telefono_bt_icon mt-2 h-12 w-12 flex items-center justify-center cursor-pointer transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/telefono.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3 relative">
+                            <label
+                                class="label_contraseña_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >Contraseña</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_contraseña pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="password"
+                                    required
+                                    placeholder="Contraseña"
+                                    maxlength="50"
+                                    minlength="8"
+                                    name="contraseña"
+                                    id="contraseña"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="mostrar_esconder_contraseña mt-2 h-12 w-12 flex items-center justify-center cursor-pointer hover:bg-white/5 transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="img_bt animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/eye_closed.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3 relative">
+                            <label
+                                class="label_repitir_contraseña_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >Repitir Contraseña</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_repitir_contraseña pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="password"
+                                    required
+                                    placeholder="Repitir Contraseña"
+                                    maxlength="50"
+                                    minlength="8"
+                                    name="repitir-contraseña"
+                                    id="repitir-contraseña"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="repitir_contraseña_bt_icon mt-2 h-12 w-12 flex items-center justify-center cursor-pointer transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/candado.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-2 mb-1 w-full text-[#ea0037] font-Inclusive_sans text-[0,9375rem] flex flex-col [&>span]:h-0 [&>span]:opacity-0 [&>span]:transition-all [&>span]:duration-[350ms] [&>span]:overflow-hidden"
+                        >
+                            <span id="alerta-contraseñas"
+                                >*Las contraseñas no coinciden</span
+                            >
+                        </div>
+                        <div
+                            class="datos_requisitos_contraseña_datos mt-1 text-[#9aa0a6] font-Inclusive_sans text-base hidden"
+                        >
+                            <div class="flex items-center">
+                                <div class="cheched_icon mr-1 hidden">
+                                    <img
+                                        src="/check.svg"
+                                        alt=""
+                                        draggable="false"
+                                    />
+                                </div>
+                                <div class="cross_icon mr-1 hidden">
+                                    <img
+                                        src="/cross.svg"
+                                        alt=""
+                                        draggable="false"
+                                    />
+                                </div>
+                                <span
+                                    class="text-base leading-4 contraseña_requisitos_text"
+                                >
+                                    La contraseña debe tener 8-50 caracteres
+                                </span>
+                            </div>
+                        </div>
+                        <div class="seguridad_contraseña_datos hidden ml-7">
+                            <div class="flex flex-nowrap mt-2">
+                                <span class="text-[#9aa0a6]"
+                                    >Seguridad de contraseña:</span
+                                ><span
+                                    class="seguridad_text ml-2 text-[#4fbef6]"
+                                    >Ninguna</span
+                                >
+                            </div>
+                            <div
+                                class="mt-1.5 ml-5 flex [&>div]:w-12 [&>div]:h-3 [&>div]:rounded-2xl [&>div]:mr-1 [&>div]:border [&>div]:border-white/5"
+                            >
+                                <div
+                                    class="seguridad_contraseña_bajo bg-[#121a2b]"
+                                >
+                                </div>
+                                <div
+                                    class="seguridad_contraseña_medio bg-[#121a2b]"
+                                >
+                                </div>
+                                <div
+                                    class="seguridad_contraseña_alto bg-[#121a2b]"
+                                >
+                                </div>
+                            </div>
+                            <div
+                                class="div_recomendaciones_contraseña overflow-hidden opacity-0 h-0 transition-all duration-[350ms]"
+                            >
+                                <span
+                                    class="recomendaciones_contraseña overflow-hidden"
+                                ></span>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="mt-6 flex justify-center">
+                        <button
+                            type="submit"
+                            class="bt_comprobar_formulario w-[70%] h-10 bg-gradient-to-r from-[#832bbf] to-[#fd3c5f] flex items-center font-Inclusive_sans rounded-lg active:from-[#ff3d61cb] active:to-[#ffad98c9] text-[19.4px] tracking-wide py-2 transition-all duration-200"
+                        >
+                            <span class="text-center w-full">Crear Cuenta</span>
+                        </button>
+                    </section>
+                    <section
+                        class="flex mt-5 text-base tracking-wide font-semibold"
+                    >
+                        <div class="grow text-center tracking-wide">
+                            <span>¿Ya tienes una cuenta?</span>
+                        </div>
+                        <div class="grow text-center">
+                            <a
+                                class="transition-all duration-150 p-2 hover:bg-blue-300/5 rounded text-[#0ea5e9] hover:text-[#ffad98c9] select-none"
+                                href="/InicioSesion"
+                                ><span>Iniciar sesión</span></a
+                            >
+                        </div>
+                    </section>
+                </form>
+            </div>
+        </div>
+        <!--beneficios por tener cuenta -->
+    </BodyPage>
+</Layout>
+
+<script>
+    const bt_contraseña = document.querySelector(
+        ".mostrar_esconder_contraseña",
+    ) as HTMLElement;
+    const img_bt_contraseña: any = document.querySelector(".img_bt");
+    const input_contraseña: any = document.querySelector(".datos_contraseña");
+    let type_password = true;
+    let timeout: any;
+    bt_contraseña.addEventListener("click", () => {
+        clearTimeout(timeout);
+        timeout = null;
+        input_contraseña.focus();
+        if (type_password) {
+            input_contraseña.type = "text";
+            img_bt_contraseña.src = "/eye_open.svg";
+            input_contraseña.addEventListener("blur", () => {
+                timeout = setTimeout(() => {
+                    input_contraseña.type = "password";
+                    img_bt_contraseña.src = "/eye_closed.svg";
+                    type_password = !type_password;
+                }, 5000);
+            });
+        } else {
+            input_contraseña.removeEventListener("blur", () => {
+                clearTimeout(timeout);
+            });
+            input_contraseña.type = "password";
+            img_bt_contraseña.src = "/eye_closed.svg";
+        }
+        type_password = !type_password;
+    });
+</script>
+<script>
+    const bt_comprobar_formulario = document.querySelector(
+        ".bt_comprobar_formulario",
+    ) as HTMLElement;
+    bt_comprobar_formulario.addEventListener("submit", (e) => {
+        e.preventDefault();
+    });
+</script>
+<script>
+    const bt_input_icon = document.querySelector(
+        ".email_bt_icon",
+    ) as HTMLElement;
+    const input_datos: any = document.querySelector(".datos_email");
+
+    bt_input_icon.addEventListener("click", () => {
+        input_datos.focus();
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_datos.value;
+        const label_datos: any = document.querySelector(".label_email_datos");
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    input_datos.addEventListener("focus", () => {
+        funcion_event_label();
+    });
+    input_datos.addEventListener("input", () => {
+        funcion_event_label();
+    });
+</script>
+<script>
+    const bt_input_icon = document.querySelector(
+        ".nombre_bt_icon",
+    ) as HTMLElement;
+    const input_datos: any = document.querySelector(".datos_nombre");
+
+    bt_input_icon.addEventListener("click", () => {
+        input_datos.focus();
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_datos.value;
+        const label_datos: any = document.querySelector(".label_nombre_datos");
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    input_datos.addEventListener("focus", () => {
+        funcion_event_label();
+    });
+    input_datos.addEventListener("input", () => {
+        funcion_event_label();
+    });
+</script>
+<script>
+    const bt_input_icon = document.querySelector(
+        ".telefono_bt_icon",
+    ) as HTMLElement;
+    const input_datos: any = document.querySelector(".datos_telefono");
+
+    bt_input_icon.addEventListener("click", () => {
+        input_datos.focus();
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_datos.value;
+        const label_datos: any = document.querySelector(
+            ".label_telefono_datos",
+        );
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    input_datos.addEventListener("focus", () => {
+        funcion_event_label();
+    });
+    input_datos.addEventListener("input", () => {
+        funcion_event_label();
+    });
+</script>
+<script>
+    const bt_input_icon = document.querySelector(
+        ".repitir_contraseña_bt_icon",
+    ) as HTMLElement;
+    const input_datos: any = document.querySelector(
+        ".datos_repitir_contraseña",
+    );
+
+    bt_input_icon.addEventListener("click", () => {
+        input_datos.focus();
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_datos.value;
+        const label_datos: any = document.querySelector(
+            ".label_repitir_contraseña_datos",
+        );
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    input_datos.addEventListener("focus", () => {
+        funcion_event_label();
+    });
+    input_datos.addEventListener("input", () => {
+        funcion_event_label();
+    });
+</script>
+<script>
+    const bt_input_icon = document.querySelector(
+        ".mostrar_esconder_contraseña",
+    ) as HTMLElement;
+    const input_datos: any = document.querySelector(".datos_contraseña");
+    const seguridad_contraseña_datos: any = document.querySelector(
+        ".seguridad_contraseña_datos",
+    );
+    const datos_requisitos_contraseña_datos: any = document.querySelector(
+        ".datos_requisitos_contraseña_datos",
+    );
+    bt_input_icon.addEventListener("click", () => {
+        input_datos.focus();
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_datos.value;
+        const label_datos: any = document.querySelector(
+            ".label_contraseña_datos",
+        );
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    const funcion_event_datos_seguridad = () => {
+        datos_requisitos_contraseña_datos.style.display = "block";
+        seguridad_contraseña_datos.style.display = "block";
+    };
+    let interval_datos_contraseña: any;
+    input_datos.addEventListener("focus", () => {
+        clearTimeout(interval_datos_contraseña);
+        funcion_event_datos_seguridad();
+        funcion_event_label();
+    });
+    input_datos.addEventListener("input", () => {
+        funcion_event_datos_seguridad();
+        funcion_event_label();
+    });
+    input_datos.addEventListener("blur", () => {
+        interval_datos_contraseña = setTimeout(() => {
+            seguridad_contraseña_datos.style.display = "none";
+            datos_requisitos_contraseña_datos.style.display = "none";
+        }, 100);
+    });
+</script>
+<script>
+    const input_contraseña: any = document.querySelector("#contraseña");
+    const input_repitir_contraseña: any = document.querySelector(
+        "#repitir-contraseña",
+    );
+    const alerta_contraseñas = document.querySelector(
+        "#alerta-contraseñas",
+    ) as HTMLElement;
+    const funcion_event = () => {
+        const datos_input_contraseña = input_contraseña.value;
+        const datos_input_repitir_contraseña = input_repitir_contraseña.value;
+        if (
+            datos_input_contraseña !== "" &&
+            datos_input_repitir_contraseña !== "" &&
+            datos_input_repitir_contraseña !== datos_input_contraseña
+        ) {
+            alerta_contraseñas.style.opacity = "1";
+            alerta_contraseñas.style.height = "auto";
+        } else {
+            alerta_contraseñas.style.opacity = "0";
+            alerta_contraseñas.style.height = "0px";
+        }
+    };
+    input_contraseña.addEventListener("input", () => {
+        funcion_event();
+    });
+    input_repitir_contraseña.addEventListener("input", () => {
+        funcion_event();
+    });
+    //validar contraseña
+    const funcion_event_contraseña_seguidad = () => {
+        let validos: boolean | null = true;
+        let seguridad: number | null = 0; //resultado final-->0:baja,1:media,2:alta
+        const datos_input_contraseña = input_contraseña.value;
+        //condiciones valida
+        if (datos_input_contraseña.length === 0) {
+            validos = null;
+        } else if (
+            !(
+                datos_input_contraseña.length >= 8 &&
+                datos_input_contraseña.length <= 50
+            )
+        ) {
+            validos = false;
+        }
+        //comprobacion seguridad
+        let tiene_espacios,
+            tiene_letras,
+            tiene_numeros,
+            tiene_minusculas,
+            tiene_mayusculas,
+            tiene_simbolos,
+            tiene_simbolos_invalidos;
+
+        if (datos_input_contraseña.length >= 8) {
+            tiene_espacios =
+                datos_input_contraseña.match(" ") != null ? true : null;
+            tiene_letras =
+                datos_input_contraseña.match(/[a-zA-ZáéíóúüñÁÉÍÓÚÜÑ]/g) != null
+                    ? true
+                    : null;
+            tiene_numeros =
+                datos_input_contraseña.match(/[0-9]/g) != null ? true : null;
+            tiene_minusculas =
+                datos_input_contraseña.match(/[a-záéíóúüñ]/g) != null
+                    ? true
+                    : null;
+            tiene_mayusculas =
+                datos_input_contraseña.match(/[A-ZÁÉÍÓÚÜÑ]/g) != null
+                    ? true
+                    : null;
+            tiene_simbolos = datos_input_contraseña
+                .replaceAll(" ", "")
+                .match(/[^a-zA-ZáéíóúüñÁÉÍÓÚÜÑ0-9]/g);
+
+            tiene_simbolos_invalidos = false;
+            if (tiene_simbolos !== null) {
+                const simbolos_validos = '!"#$%&()*+,-./:;<=>?@[]^_`{|}~'.split(
+                    "",
+                );
+                simbolos_validos.push("'");
+                for (let i = 0; i < tiene_simbolos.length; i++) {
+                    for (let j = 0; j < simbolos_validos.length; j++) {
+                        let valido_simbolo = simbolos_validos.includes(
+                            tiene_simbolos[i],
+                        );
+                        if (valido_simbolo === false) {
+                            tiene_simbolos_invalidos = true;
+                            break;
+                        }
+                    }
+                    if (tiene_simbolos_invalidos) {
+                        break;
+                    }
+                }
+            }
+            tiene_simbolos = tiene_simbolos != null ? true : null;
+        } else {
+            seguridad = null;
+        }
+        //resultados finales
+        //resultado validacion
+        const check_icon: any = document.querySelector(".cheched_icon");
+        const cross_icon: any = document.querySelector(".cross_icon");
+        if (validos === true) {
+            cross_icon.style.display = "none";
+            check_icon.style.display = "block";
+        } else if (validos === false) {
+            check_icon.style.display = "none";
+            cross_icon.style.display = "block";
+        } else {
+            cross_icon.style.display = "none";
+            check_icon.style.display = "none";
+        }
+        //resultado seguridad
+        let recomendacion_text_contraseña: null | string = null;
+        let obligatorio_realizar_recomendacion: boolean = false;
+        //condiciones
+        if (tiene_espacios === true && recomendacion_text_contraseña === null) {
+            recomendacion_text_contraseña = "Elimine los espacios";
+            obligatorio_realizar_recomendacion = true;
+        }
+        if (
+            tiene_simbolos_invalidos === true &&
+            recomendacion_text_contraseña === null
+        ) {
+            recomendacion_text_contraseña =
+                'Solo se permiten como símbolos: ! " # $ % & ( ) * + , - . / : ; < = > ? @ [ ] ^ _ ` { | } ~ ';
+            obligatorio_realizar_recomendacion = true;
+        }
+        if (
+            tiene_letras === false &&
+            recomendacion_text_contraseña === null &&
+            datos_input_contraseña.length >= 8
+        ) {
+            recomendacion_text_contraseña =
+                "La contraseña debe contener letras";
+            obligatorio_realizar_recomendacion = true;
+        }
+        if (
+            tiene_minusculas === false &&
+            recomendacion_text_contraseña === null &&
+            datos_input_contraseña.length >= 8
+        ) {
+            recomendacion_text_contraseña =
+                "Es recomendable que la contraseña tenga minúsculas";
+            obligatorio_realizar_recomendacion = false;
+        }
+        if (tiene_letras == true && seguridad !== null) {
+            seguridad++;
+        }
+        if (tiene_numeros == true && seguridad !== null) {
+            seguridad++;
+        }
+        if (tiene_minusculas == true && seguridad !== null) {
+            seguridad++;
+        }
+        if (tiene_mayusculas == true && seguridad !== null) {
+            seguridad++;
+        }
+        if (tiene_simbolos == true && seguridad !== null) {
+            seguridad++;
+        }
+        //resutlado final seguridad
+        if (seguridad !== null && seguridad <= 2) {
+            seguridad = 0;
+        } else if (
+            seguridad !== null &&
+            seguridad > 2 &&
+            (seguridad <= 3 ||
+                (seguridad <= 4 && datos_input_contraseña.length <= 12))
+        ) {
+            seguridad = 1;
+        } else if (
+            seguridad !== null &&
+            ((seguridad <= 3 && datos_input_contraseña.length >= 18) ||
+                (seguridad >= 4 && datos_input_contraseña.length >= 12))
+        ) {
+            seguridad = 2;
+        } else {
+            seguridad = null;
+        }
+        console.log(seguridad);
+        //mostrar recomendacion
+        const text_recomendacion_html: any = document.querySelector(
+            ".recomendaciones_contraseña",
+        );
+        const div_text_recomendacion_html: any = document.querySelector(
+            ".div_recomendaciones_contraseña",
+        );
+        if (recomendacion_text_contraseña !== null) {
+            if (!obligatorio_realizar_recomendacion) {
+                text_recomendacion_html.innerHTML = `<font class="text-[#00b090] ">* (${recomendacion_text_contraseña})</font>`;
+            } else {
+                text_recomendacion_html.innerHTML = `<font class="text-[#f64f71] ">! (${recomendacion_text_contraseña})</font>`;
+            }
+            div_text_recomendacion_html.style.height = "auto";
+            div_text_recomendacion_html.style.opacity = "1";
+        } else {
+            div_text_recomendacion_html.style.opacity = "0";
+            div_text_recomendacion_html.style.height = "0px";
+        }
+        //seguridad text
+        const seguridad_text_html: any =
+            document.querySelector(".seguridad_text");
+        const barra_seguridad_baja: any = document.querySelector(
+            ".seguridad_contraseña_bajo",
+        );
+        const barra_seguridad_media: any = document.querySelector(
+            ".seguridad_contraseña_medio",
+        );
+        const barra_seguridad_alta: any = document.querySelector(
+            ".seguridad_contraseña_alto",
+        );
+        if (seguridad === 2) {
+            seguridad_text_html.style.color = "#00b090";
+            seguridad_text_html.innerHTML = "Alta";
+            barra_seguridad_baja.style.background = "#f64f71";
+            barra_seguridad_media.style.background = "#fca316";
+            barra_seguridad_alta.style.background = "#00b090";
+        } else if (seguridad === 1) {
+            seguridad_text_html.style.color = "#fca316";
+            seguridad_text_html.innerHTML = "Media";
+            barra_seguridad_baja.style.background = "#f64f71";
+            barra_seguridad_media.style.background = "#fca316";
+            barra_seguridad_alta.style.background = "#121a2b";
+        } else if (seguridad === 0) {
+            seguridad_text_html.style.color = "#f64f71";
+            seguridad_text_html.innerHTML = "Baja";
+            barra_seguridad_baja.style.background = "#f64f71";
+            barra_seguridad_media.style.background = "#121a2b";
+            barra_seguridad_alta.style.background = "#121a2b";
+        } else {
+            seguridad_text_html.style.color = "#4fbef6";
+            seguridad_text_html.innerHTML = "Ninguna";
+            barra_seguridad_baja.style.background = "#121a2b";
+            barra_seguridad_media.style.background = "#121a2b";
+            barra_seguridad_alta.style.background = "#121a2b";
+        }
+    };
+    input_contraseña.addEventListener("input", () => {
+        funcion_event_contraseña_seguidad();
+    });
+    input_contraseña.addEventListener("click", () => {
+        funcion_event_contraseña_seguidad();
+    });
+</script>

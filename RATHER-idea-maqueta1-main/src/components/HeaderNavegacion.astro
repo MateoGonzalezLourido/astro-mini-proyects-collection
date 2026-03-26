@@ -1,0 +1,194 @@
+<header
+    class="relative top-0 left-0 w-full flex items-center justify-between bg-[#101728] z-40"
+>
+    <div
+        id="text-logo"
+        class="mt-14 select-none flex transition-opacity duration-1000 flex-grow basis-0 animate-fade-right animate-once animate-duration-[400ms] animate-ease-in-out animate-normal animate-fill-forwards"
+    >
+        <a
+            href="/PaginaPrincipal"
+            class="cursor-pointer flex border-2 border-transparent rounded p-1 active:border-gray-100 active:bg-white/5 transition-all duration-200"
+        >
+            <div class="mr-3">
+                <img
+                    class="w-12 min-w-[48px]"
+                    src="logo_rather.svg"
+                    alt="Rather logo"
+                />
+            </div>
+            <div>
+                <span class="text-white text-3xl font-bold font-Rather">
+                    Rather
+                </span>
+            </div>
+        </a>
+    </div>
+    <nav
+        class="min-[840px]:flex hidden nav-opciones lg:ml-8 text-graywhite-100 font-normal"
+    >
+        <ul
+            class="flex [&>div>div>li]:lg:text-xl [&>div>li]:text-lg [&>div>li>a]:transition-colors [&>div>li>]:list-none [&>div>li>a]:duration-600 [&>div>li>a]:inline-block [&>div]:lg:ml-0 [&>div]:lg:mr-4 mr-0 ml-4 select-none"
+        >
+            <div
+                class="[&>.barra-inferior-opcion]:active:w-0 [&>.barra-inferior-opcion]:hover:w-full animate-flip-down animate-once animate-duration-[400ms]"
+            >
+                <div
+                    class="border-2 border-transparent rounded p-1 active:border-gray-100 active:bg-white/5 transition-all duration-200"
+                >
+                    <li class="font-Open_sans tracking-wider">
+                        <a href="#">TIENDA</a>
+                    </li>
+                </div>
+                <div
+                    class="barra-inferior-opcion bg-white h-[1px] w-0 mt-0.5 transition-all duration-500"
+                >
+                </div>
+            </div>
+            <div
+                class="[&>.barra-inferior-opcion]:active:w-0 [&>.barra-inferior-opcion]:hover:w-full animate-flip-down animate-once animate-duration-[400ms] animate-delay-75"
+            >
+                <div
+                    class="border-2 border-transparent rounded p-1 active:border-gray-100 active:bg-white/5 transition-all duration-200"
+                >
+                    <li>
+                        <a class="font-Open_sans tracking-wider" href="#"
+                            >ENCARGOS</a
+                        >
+                    </li>
+                </div>
+                <div
+                    class="barra-inferior-opcion bg-white h-[1px] w-0 mt-0.5 transition-all duration-500"
+                >
+                </div>
+            </div>
+            <div
+                class="[&>.barra-inferior-opcion]:active:w-0 [&>.barra-inferior-opcion]:hover:w-full animate-flip-down animate-once animate-duration-[400ms] animate-delay-150"
+            >
+                <div
+                    class="border-2 border-transparent rounded p-1 active:border-gray-100 active:bg-white/5 transition-all duration-200"
+                >
+                    <li>
+                        <a class="font-Open_sans tracking-wider" href="#"
+                            >CONTÁCTANOS</a
+                        >
+                    </li>
+                </div>
+                <div
+                    class="barra-inferior-opcion bg-white h-[1px] w-0 mt-0.5 transition-all duration-500"
+                >
+                </div>
+            </div>
+            <div
+                class="[&>.barra-inferior-opcion]:active:w-0 [&>.barra-inferior-opcion]:hover:w-full animate-flip-down animate-once animate-duration-[400ms] animate-delay-[225ms]"
+            >
+                <div
+                    class="border-2 border-transparent rounded p-1 active:border-gray-100 active:bg-white/5 transition-all duration-200"
+                >
+                    <li>
+                        <a
+                            class="font-Open_sans tracking-wider"
+                            href="/SobreNosotros">SOBRE NOSOTROS</a
+                        >
+                    </li>
+                </div>
+                <div
+                    class="barra-inferior-opcion bg-white h-[1px] w-0 mt-0.5 transition-all duration-500"
+                >
+                </div>
+            </div>
+        </ul>
+        <div class="flex items-center">
+            <a href="/Compromisos"
+                class="cursor-pointer flex active:bg-white/5 transition-all duration-200 hover:shadow border-2 border-transparent rounded p-1 active:border-gray-100"
+                title="Compromisos Rather"
+            >
+                <img class="w-7" src="/compromiso.svg" alt="compromisos" />
+            </a>
+        </div>
+    </nav>
+    <div
+        class="bt-menu-opciones min-[840px]:hidden block animate-fade animate-once animate-duration-[500ms] z-40"
+    >
+        <div class="z-0">
+            <button
+                class="bt-menu-opciones transition-colors duration-200 flex items-center justify-center hover:bg-slate-200/5 p-1.5 rounded-full active:bg-white/10 absolute top-4 right-0"
+            >
+                <img
+                    draggable="false"
+                    loading="lazy"
+                    class="w-10"
+                    src="menu.svg"
+                    alt="menu opciones"
+                />
+            </button>
+        </div>
+        <div
+            class="menu-lista-opciones fixed w-[50%] h-screen py-4 top-0 right-[-50%] z-40 bg-[#1a2131] shadow animate-duration-500 animate-delay-75 animate-jump-out transition-all duration-700"
+        >
+            <div
+                class="bt-cerrar-menu-opciones absolute top-0 right-0 mr-2 transition-colors duration-200 flex items-center justify-center hover:bg-slate-200/5 p-1.5 rounded-full active:bg-white/10 cursor-pointer w-10 h-10 my-2"
+            >
+                <img
+                    class="relative w-10 h-10"
+                    src="cerrar.svg"
+                    alt="cerrar menu"
+                />
+            </div>
+            <ul
+                class="relative top-10 w-full [&>li]:text-slate-300 [&>li]:text-lg [&>li>a>span]:ml-5 [&>li]:py-2 [&>li]:pr-4 [&>li]:cursor-pointer [&>li]:transition [&>li]:duration-300 tracking-wide"
+            >
+                <li class="hover:bg-white/5 hover:shadow flex items-center">
+                    <a class="w-full" href="#"
+                        ><span class="text-left">TIENDA</span></a
+                    >
+                </li>
+                <li class="hover:bg-white/5 hover:shadow flex items-center">
+                    <a class="w-full" href="#"
+                        ><span class="text-left">ENCARGOS</span></a
+                    >
+                </li>
+                <li class="hover:bg-white/5 hover:shadow flex items-center">
+                    <a class="w-full" href="#"
+                        ><span class="text-left">CONTÁCTANOS</span></a
+                    >
+                </li>
+                <li class="hover:bg-white/5 hover:shadow flex items-center">
+                    <a class="w-full" href="/SobreNosotros"
+                        ><span class="text-left">SOBRE NOSOTROS</span></a
+                    >
+                </li>
+                <li class="hover:bg-white/5 hover:shadow flex items-center">
+                    <a class="w-full flex" href="/SobreNosotros"
+                        ><img
+                            class="ml-5"
+                            src="/compromiso.svg"
+                            alt="compromisos"
+                        /><span class="text-left">COMPROMISOS</span></a
+                    >
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<script>
+    const bt_menu_opciones = document.querySelector(
+        ".bt-menu-opciones",
+    ) as HTMLElement;
+    const menu_opciones = document.querySelector(
+        ".menu-lista-opciones",
+    ) as HTMLElement;
+    let flip_flop = false;
+
+    bt_menu_opciones.addEventListener("click", () => {
+        if (!flip_flop) {
+            menu_opciones.classList.remove("animate-jump-out");
+            menu_opciones.classList.add("animate-fade-left");
+            menu_opciones.style.right = "0%";
+        } else {
+            menu_opciones.classList.remove("animate-fade-left");
+            menu_opciones.classList.add("animate-jump-out");
+        }
+        flip_flop = !flip_flop;
+    });
+</script>

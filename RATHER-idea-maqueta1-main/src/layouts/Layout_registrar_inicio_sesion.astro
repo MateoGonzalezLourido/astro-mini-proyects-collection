@@ -1,0 +1,37 @@
+---
+interface Props {
+	title: string;
+}
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Astro description" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml+png" href="/logo_rather.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/libphonenumber-js/1.7.52/libphonenumber-js.min.js"></script>
+
+	</head>
+	<body>
+		<slot />
+		<style is:global>
+			@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque&display=swap");
+			@import url("https://fonts.googleapis.com/css2?family=Open+Sans&display=swap");
+			@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap');
+			@import url("https://fonts.googleapis.com/css2?family=Inclusive+Sans&display=swap");
+			html {
+				color-scheme: dark light;
+			}
+			body {
+				background-color: #101728;
+				overflow: hidden auto;
+				font-kerning: none;
+			}
+		</style>
+	</body>
+</html>

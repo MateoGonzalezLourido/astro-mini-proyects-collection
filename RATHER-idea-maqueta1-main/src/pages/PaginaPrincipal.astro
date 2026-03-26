@@ -1,0 +1,164 @@
+---
+import HeaderNav from "../components/HeaderNavegacion.astro";
+import BodyPage from "../components/BodyPage.astro";
+import FooterInfo from "../components/FooterInfo.astro";
+import Layout from "../layouts/Layout.astro";
+import ListaResenas from "../components/ListaReseñas.astro";
+---
+
+<Layout title="Rather página principal">
+	<BodyPage>
+		<HeaderNav />
+		<main class="relative mt-14">
+			<section
+				class="grid grid-cols-3 grid-rows-[auto_minmax(200px,_1fr)_100px]"
+			>
+				<article
+					class="flex flex-wrap w-screen row-start-1 row-end-2 col-start-1 col-end-3"
+				>
+					<div class="relative md:w-[41rem] w-[28rem] sm:w-[36rem] ">
+						<div
+							class="text-alcibeche font-poppins font-bold tracking-wide [text-shadow:_0px_0px_1.5px_#4f5052] xl:leading-[47px] xl:text-[42px] md:text-[40px] md:leading-[44px] sm:text-[37px] sm:leading-[37.5px] text-[30px] leading-[32.5px] "
+						>
+							<h1>
+								Consigue rápidamente el ordenador moderno que
+								mejor se adapte a su situación.
+							</h1>
+						</div>
+						<div
+							class="mt-4  font-bold text-graywhite-200 font-poppins [text-shadow:_0px_0px_1.5px_#4f5052] tracking-wide text-lg md:text-xl md:font-extrabold sm:text-lg"
+						>
+							<span>! Contáctanos y consíguelo ya !</span>
+						</div>
+					</div>
+					<div
+						class="xl:w-96 xl:h-96 sm:w-80 sm:h-80 w-64 h-64 overflow-hidden select-none rounded-3xl shadow-[0_0px_20px_0px_#223e9e] xl:my-14 my-16 xl:ml-20 ml-0 animate-fade lg:block hidden"
+					>
+						<ul
+							title="Monta tu set up"
+							class="flex animate-[SliderCollage_16s_infinite] [&>img]:block [&>img]:w-[705.85968656px] [&>img]:h-[340.63232127px] [&>img]:xl:w-[795.85968656px] [&>img]:xl:h-[430.63232127px]"
+						>
+							<li>
+								<img
+									class="object-fill h-[430.63232127px] min-w-[795.85968656px] transform translate-x-[-74.8617618px] translate-y-[-11.90593844px] rotate-[-1.4deg] transform-origin-[470.28417349px 264.48169612px]"
+									loading="lazy"
+									draggable="false"
+									src="inicio_pc_gamer.jpg"
+									alt="imagenes de decoración"
+								/>
+							</li>
+							<li>
+								<img
+									class="object-fill h-[430.63232127px] min-w-[795.85968656px] transform translate-x-[-168.97348468px] translate-y-[-29.92668748px] rotate-[-0.4deg] transform-origin-[ 474.1395287px 266.81616064px]"
+									id="div-decoraciones"
+									loading="lazy"
+									draggable="false"
+									src="inicio_pc_gamer2.webp"
+									alt="imagenes de decoración"
+								/>
+							</li>
+							<li>
+								<img
+									class="object-fill h-[430.63232127px] min-w-[795.85968656px] transform translate-x-[-126.65915249px] translate-y-[-26.32106369px] rotate-[0deg] transform-origin-[467.92984328px 263.21053684px]"
+									id="div-decoraciones"
+									loading="lazy"
+									draggable="false"
+									src="inicio_pc_gamer3.webp"
+									alt="imagenes de decoración"
+								/>
+							</li>
+							<li>
+								<img
+									class="object-fill h-[430.63232127px] min-w-[795.85968656px] transform translate-x-[-29.46701039px] translate-y-[-5.05152536px] rotate-[0deg] transform-origin-[449.34991227px 252.57576768px]"
+									id="div-decoraciones"
+									loading="lazy"
+									draggable="false"
+									src="inicio_pc_gamer4.jpg"
+									alt="imagenes de decoración"
+								/>
+							</li>
+						</ul>
+					</div>
+				</article>
+				<article
+					class="relative row-start-2 row-end-3 col-start-1 col-end-4 lg:mt-0 mt-16"
+				>
+					<div
+						class="text-alcibeche font-poppins md:font-bold md:text-4xl font-normal text-3xl tracking-wide [text-shadow:_0px_0px_1.5px_#4f5052] justify-start"
+					>
+						<span>¡ PROXIMAMENTE !</span>
+					</div>
+					<a
+						class="relative bg-white inline-block rounded-3xl"
+						href="/SobreNosotros"
+					>
+						<div
+							class="absolute top-0 sm:w-52 sm:h-12 w-48 h-10  p-1.5 bg-gradient-to-r from-[#ff3d60] to-[#ffad98] rounded-3xl flex items-center justify-center cursor-pointer select-none text-[#0e1132] sm:text-lg text-base font-poppins tracking-wide sm:mt-1 mt-0 animate-jump animate-once animate-duration-1000 animate-delay-500 animate-ease-in-out"
+						>
+							<span>más información</span>
+						</div>
+					</a>
+				</article>
+			</section>
+			<section class="relative pb-12 w-full">
+				<h3
+					class="m-0 text-2xl font-normal text-graywhite-100 font-poppins [text-shadow:_0px_0px_1.5px_#4f5052] tracking-wide"
+				>
+					Reseñas de clientes
+				</h3>
+				<h5
+					class="m-0 text-base font-medium text-graywhite-200 font-Open_sans [text-shadow:_0px_0px_1.5px_#4f5052] tracking-normal"
+				>
+					Comparte tu opinión con nosotros
+				</h5>
+				<div
+					class="grid grid-cols-1 gap-6 lg:gap-8 sm:grid-cols-2 lg:grid-cols-3 scroll-mt-3"
+				>
+					<ListaResenas />
+				</div>
+				<div
+					class="footer-reseñas flex justify-center bg-gradient-to-t from-slate-900 absolute bottom-0 inset-x-0 pointer-events-none pt-32 pb-8 transition-opacity duration-300 opacity-100"
+				>
+					<button
+						class="relative bg-slate-900 hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-1 text-sm text-white font-semibold h-12 px-6 rounded-lg flex items-center dark:bg-slate-700 dark:hover:bg-slate-600 cursor-pointer tracking-wide select-none transition-transform translate-y-4 pointer-events-auto"
+					>
+						<span>Mostrar más...</span>
+					</button>
+				</div>
+			</section>
+			<section class="mt-16 pb-14">
+				<div
+					class="relative w-wull text-center bg-sky-200/5 p-4 rounded-md"
+				>
+					<h3
+						class="m-0 text-2xl font-normal text-graywhite-100 font-poppins [text-shadow:_0px_0px_1.5px_#4f5052] tracking-wide mb-3"
+					>
+						Compromisos con el cliente
+					</h3>
+					<div
+						class="text-slate-300 tracking-wide text-base min-w-full leading-snug"
+					>
+						<h2 class="m-0">
+							En Rather tenemos como objetivo ofrecer la mejor
+							experiencia posible a nuestros clientes. Para
+							conseguir ayudarte a tomar la mejor decisión no solo
+							queremos que nuestros productos tengan la mejor
+							relación calidad-precio, si no que deben de estar
+							acompañados de los servicios adecuados.
+						</h2>
+					</div>
+					<div class="mt-6 flex justify-center">
+						<a
+							href="/Compromisos"
+							class="relative flex items-center
+				 w-52 h-12 p-1.5 bg-gradient-to-r from-[#b686ff] to-[#ff8991] rounded-xl justify-center cursor-pointer select-none text-[#0e1132] text-lg font-poppins tracking-wide mt-1 animate-jump animate-once animate-duration-1000 animate-delay-1000 animate-ease-in-out"
+						>
+							<span>Ver compromisos</span>
+						</a>
+					</div>
+				</div>
+			</section>
+			<FooterInfo />
+		</main>
+	</BodyPage>
+</Layout>

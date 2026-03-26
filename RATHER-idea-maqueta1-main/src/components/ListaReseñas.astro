@@ -1,0 +1,133 @@
+---
+import ComentarioResea from "./ComentarioReseña.astro";
+---
+
+<ul class="lista1 relative w-full mt-3 flex flex-col overflow-y-hidden">
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC siempre que prefieras tener calidad y modernidad"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC siempre que prefieras tener calidad y modernidad"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="Disfruta solo de lo mejor"
+        puntuacion_reseña="4"
+    />
+</ul>
+<ul class="lista2 relative w-full mt-3 flex flex-col overflow-y-hidden">
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC siempre que prefieras tener calidad y modernidad"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC siempre que prefieras tener calidad y modernidad"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="Disfruta solo de lo mejor"
+        puntuacion_reseña="4"
+    />
+</ul>
+<ul class="lista3 relative w-full mt-3 flex flex-col overflow-y-hidden">
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC siempre que prefieras tener calidad y modernidad"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC siempre que prefieras tener calidad y modernidad"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="La mejor plataforma para comprar PC"
+        puntuacion_reseña="4"
+    />
+    <ComentarioResea
+        nombre_reseña="Mateo González"
+        persona_reseña="PC componentes"
+        text_reseña="Disfruta solo de lo mejor"
+        puntuacion_reseña="4"
+    />
+</ul>
+<script>
+    const display = ["none", "flex"];
+    const lista2 = document.querySelector(".lista2") as HTMLElement;
+    const lista3 = document.querySelector(".lista3") as HTMLElement;
+    globalThis.addEventListener("resize", () => {
+        const ancho_pantalla = globalThis.innerWidth as number;
+        if (ancho_pantalla <= 1020) {
+            lista3.style.display = display[0];
+        }
+        if (ancho_pantalla <= 640) {
+            lista2.style.display = display[0];
+        }
+        if (ancho_pantalla > 1020) {
+            lista3.style.display = display[1];
+        }
+        if (ancho_pantalla > 640) {
+            lista2.style.display = display[1];
+        }
+    });
+</script>
+<script>
+    //cargar reseñas de la base de datos
+
+    //mandar reseñas a las listas
+    const max_ancho_pantalla = globalThis.screen.width as number;
+    if (max_ancho_pantalla > 1020) {
+        //mostrar en las 3 listas
+    } else if (max_ancho_pantalla > 640) {
+        //mostrar en las 2 listas
+    } else {
+        //mostrar en  1 lista
+    }
+</script>

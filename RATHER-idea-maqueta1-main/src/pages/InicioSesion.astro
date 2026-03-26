@@ -1,0 +1,250 @@
+---
+import Layout from "../layouts/Layout.astro";
+import HeaderNav from "../components/HeaderNavegacion.astro";
+import BodyPage from "../components/BodyPage.astro";
+---
+
+<Layout title="Rather | inicio de sesión">
+    <BodyPage>
+        <HeaderNav />
+        <div class="w-full flex justify-center mt-8 h-[calc(100% - 105px)]">
+            <div
+                class="xl:w-[60%] lg:w-[45%] md:w-[40%] w-[45%] sm:block hidden"
+            >
+            </div>
+            <div
+                class="xl:w-[40%] lg:w-[55%] md:w-[60%] sm:w-[55%] w-[100%] h-full flex items-center justify-center"
+            >
+                <div
+                    class="sm:block hidden absolute xl:left-[60%] lg:left-[45%] md:left-[40%] left-[45%] top-0 w-0.5 h-[calc(100%-3rem)] bg-gradient-to-r from-[rgba(132, 43, 191, 0.55)] to-[rgba(221, 55, 119, 0.55)] from-[#ff3d6167] to-[#ffad9863]"
+                >
+                </div>
+                <form class="w-[450px] rounded-lg">
+                    <header
+                        class="flex justify-center animate-fade animate-duration-[400ms] animate-ease-in"
+                    >
+                        <h1
+                            class="text-white text-3xl font-poppins shadow-sm [text-shadow:_0px_0px_1.5px_#4f5052] text-center font-medium"
+                        >
+                            Iniciar Sesión
+                        </h1>
+                    </header>
+                    <section class="mt-7 flex justify-center">
+                        <ul class="w-[75%] flex flex-col justify-center">
+                            <li
+                                class="relative w-full h-9 select-none [&>a]:animate-fade-down [&>a]:animate-duration-[800ms] [&>a]:animate-ease-in-out"
+                            >
+                                <a
+                                    href="#"
+                                    class="w-full h-full absolute top-0 left-0"
+                                    ><div
+                                        class="w-full h-10 bg-white hover:bg-[#dfdfdf] cursor-pointer rounded-sm flex items-center justify-center transition-colors duration-200"
+                                    >
+                                        <img
+                                            draggable="false"
+                                            class="w-6 ml-4"
+                                            src="/logo_google.svg"
+                                        /><span
+                                            class="grow text-sm font-semibold font-Open_sans text-center text-[#27272a]"
+                                            >Iniciar sesión con Google</span
+                                        >
+                                    </div></a
+                                >
+                            </li>
+                        </ul>
+                    </section>
+                    <div
+                        class="relative mt-4 mb-3 flex justify-center items-center w-[85%] left-[7.5%]"
+                    >
+                        <div class="h-0.5 flex-1 bg-slate-800 w-full"></div>
+                        <span class="text-lg text-slate-800 mx-1 text-center"
+                            >O</span
+                        >
+                        <div class="h-0.5 grow bg-slate-800"></div>
+                    </div>
+                    <section
+                        class="mt-2 relative flex flex-col w-[75%] left-[12.5%] [&>div>input]:bg-gray-900/5 [&>div>input]:border-b-2 [&>div>input]:border-slate-600/60 [&>div>input]:mt-2 [&>div>input]:h-12 [&>div>input]:outline-none [&>div>input]:pl-3 [&>div>input]:w-full [&>div>input]:font-Inclusive_sans [&>div>input]:py-1 [&>div>input]:text-lg [&>div>input]:transition-all [&>div>input]:duration-100 [&>div>input]:shadow-sm"
+                    >
+                        <div class="relative">
+                            <label
+                                class="label_email_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >E-mail</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_email pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="email"
+                                    placeholder="E-mail"
+                                    required
+                                    maxlength="80"
+                                    name="correo"
+                                    id="correo"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="email_bt_icon mt-2 h-12 w-12 flex items-center justify-center cursor-pointer transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/email.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-3 relative">
+                            <label
+                                class="label_contraseña_datos absolute top-[-5px] left-3 text-sm font-bold font-Inter_var z-10 [text-shadow:_0px_0px_1.5px_#4f5052] opacity-0 transition-opacity duration-[350ms]"
+                                >Contraseña</label
+                            >
+                            <div>
+                                <input
+                                    class="datos_contraseña pr-12 bg-gray-900/5 border-b-2 border-slate-600/60 mt-2 h-12 outline-none pl-3 w-full font-Inclusive_sans py-1 text-lg transition-all duration-200 shadow-sm focus:border-b-4 focus:backdrop-blur focus:bg-slate-500/5 focus:border-slate-500/30 focus:shadow rounded-t"
+                                    type="password"
+                                    placeholder="Contraseña"
+                                    required
+                                    maxlength="50"
+                                    minlength="8"
+                                    name="contraseña"
+                                    id="contraseña"
+                                />
+                                <div class="absolute right-0 top-0">
+                                    <div
+                                        class="mostrar_esconder_contraseña mt-2 h-12 w-12 flex items-center justify-center cursor-pointer hover:bg-white/5 transition-all duration-200 rounded-t select-none"
+                                    >
+                                        <img
+                                            class="img_bt animate-fade animate-duration-[800ms] animate-ease-in"
+                                            src="/eye_closed.svg"
+                                            alt=""
+                                            draggable="false"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-2 w-full text-[#ea0037] font-Inclusive_sans text-[0,9375rem] flex flex-col [&>span]:hidden"
+                        >
+                            <span id="alerta-datos"
+                                >*El correo o contraseña son incorrectos</span
+                            >
+                        </div>
+                        <div
+                            class="mt-2 w-full text-[rgb(34,130,255)] font-Inclusive_sans text-[0,9375rem]"
+                        >
+                            <a
+                                class="relative transition-all duration-150 p-1 hover:bg-blue-300/5 rounded active:text-[#0ea5e9] select-none inline-block"
+                                href="#">¿Has olvidado tu correo electrónico?</a
+                            >
+                            <a
+                                class="relative transition-all duration-150 p-1 hover:bg-blue-300/5 rounded active:text-[#0ea5e9] select-none inline-block"
+                                href="#">¿Has olvidado tu contraseña?</a
+                            >
+                        </div>
+                    </section>
+                    <section class="mt-6 flex justify-center">
+                        <button
+                            type="submit"
+                            class="w-[70%] h-10 bg-gradient-to-r from-[#832bbf] to-[#fd3c5f] flex items-center font-Inclusive_sans rounded-lg active:from-[#ff3d61cb] active:to-[#ffad98c9] text-[19.4px] tracking-wide py-2 transition-all duration-200"
+                        >
+                            <span class="text-center w-full"
+                                >Iniciar Sesión</span
+                            >
+                        </button>
+                    </section>
+                    <section
+                        class="flex mt-5 text-base tracking-wide font-semibold"
+                    >
+                        <div class="grow text-center tracking-wide">
+                            <span>¿Eres nuevo?</span>
+                        </div>
+                        <div class="grow text-center">
+                            <a
+                                class="transition-all duration-150 p-2 hover:bg-blue-300/5 rounded text-[#0ea5e9] hover:text-[#ffad98c9] select-none"
+                                href="/RegistrarCuenta"
+                                ><span>Créate una cuenta</span></a
+                            >
+                        </div>
+                    </section>
+                </form>
+            </div>
+        </div>
+    </BodyPage>
+</Layout>
+
+<script>
+    const bt_contraseña = document.querySelector(
+        ".mostrar_esconder_contraseña",
+    ) as HTMLElement;
+    const img_bt_contraseña: any = document.querySelector(".img_bt");
+    const input_contraseña: any = document.querySelector(".datos_contraseña");
+    let type_password = true;
+    let timeout: any;
+    bt_contraseña.addEventListener("click", () => {
+        clearTimeout(timeout);
+        timeout = null;
+        input_contraseña.focus();
+        if (type_password) {
+            input_contraseña.type = "text";
+            img_bt_contraseña.src = "/eye_open.svg";
+            input_contraseña.addEventListener("blur", () => {
+                timeout = setTimeout(() => {
+                    input_contraseña.type = "password";
+                    img_bt_contraseña.src = "/eye_closed.svg";
+                    type_password = !type_password;
+                }, 5000);
+            });
+        } else {
+            input_contraseña.removeEventListener("blur", () => {
+                clearTimeout(timeout);
+            });
+            input_contraseña.type = "password";
+            img_bt_contraseña.src = "/eye_closed.svg";
+        }
+        type_password = !type_password;
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_contraseña.value;
+        const label_datos: any = document.querySelector(
+            ".label_contraseña_datos",
+        );
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    input_contraseña.addEventListener("focus", () => {
+        funcion_event_label();
+    });
+    input_contraseña.addEventListener("input", () => {
+        funcion_event_label();
+    });
+</script>
+<script>
+    const bt_input_icon = document.querySelector(
+        ".email_bt_icon",
+    ) as HTMLElement;
+    const input_datos: any = document.querySelector(".datos_email");
+
+    bt_input_icon.addEventListener("click", () => {
+        input_datos.focus();
+    });
+    const funcion_event_label = () => {
+        const texto_datos = input_datos.value;
+        const label_datos: any = document.querySelector(".label_email_datos");
+        if (texto_datos != "") {
+            label_datos.style.opacity = "1";
+        } else {
+            label_datos.style.opacity = "0";
+        }
+    };
+    input_datos.addEventListener("focus", () => {
+        funcion_event_label();
+    });
+    input_datos.addEventListener("input", () => {
+        funcion_event_label();
+    });
+</script>
